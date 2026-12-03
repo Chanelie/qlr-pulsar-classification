@@ -30,9 +30,6 @@ tests/        lightweight regression tests
 run.py        single user-facing command entry point
 ```
 
-Generated caches, figures, and logs are not tracked. They are created locally
-when the experiments and analysis commands are run.
-
 ## Installation
 
 Python 3.10 was used for the experiments. Install the recorded dependencies
