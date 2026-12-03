@@ -58,6 +58,5 @@ python run.py aggregate
 python run.py figures --set all
 ```
 
-The full grid is computationally expensive and the launcher requires Linux,
-GNU `screen`, and `taskset`. Do not combine caches from different experiment
-runs when comparing or reporting results.
+The full grid is computationally expensive. When comparing or reporting
+results, use caches produced by a single run of the experiments.
